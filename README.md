@@ -38,6 +38,10 @@ I'm a full-cycle developer based remotely in the UK with over 10 years of profes
 <a href="https://dotnet.microsoft.com"><img src="https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white" alt=".NET"/></a>
 <a href="https://dotnet.microsoft.com/en-us/apps/aspnet/mvc"><img src="https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=flat&logo=dotnet&logoColor=white" alt="ASP.NET MVC"/></a>
 
+**Scripting & AI**
+
+<a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/></a>
+
 **Frontend**
 
 <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5"/></a>
@@ -75,6 +79,7 @@ I'm a full-cycle developer based remotely in the UK with over 10 years of profes
 | [roadmap-retos-programacion](https://github.com/elhdrond/roadmap-retos-programacion) | Weekly programming challenges by @mouredev — solving in Python |
 | [hello-git](https://github.com/elhdrond/hello-git) | Git & GitHub course by @mouredev |
 | [hello-bash-shell](https://github.com/elhdrond/hello-bash-shell) | Bash & Shell scripting course by @mouredev |
+| [mouredev-pro](https://github.com/elhdrond/mouredev-pro) | MoureDev Pro master content — exercises and projects across multiple courses |
 
 ---
 
